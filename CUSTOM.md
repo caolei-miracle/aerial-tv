@@ -22,7 +22,7 @@ Not meant for a pull request: it is our own line of changes, kept on top of `mai
 | MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | 2026-11-21 | `2.0-custom-movie` 154 (installed over 153; smaller info card, trailer row removed, verified on TV) |
 | MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | 2026-11-21 | `2.15-custom-movie` 158 (installed over 154; upstream 2.15 + all customs, verified on TV) |
 | MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | — | `2.16-custom-movie` 160 (code merged 2026-11-23, NOT built/installed; TV still on 158) |
-| MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | — | `2.21-custom-movie` 171 (code merged 2026-11-29, NOT built/installed; TV still on 158) |
+| MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | 2026-11-29 | `2.21-custom-movie` 171 (installed over 158; upstream 2.21 + all customs, verified on TV) |
 
 Home Guard is on (accessibility list), `keep_adb` on, notification listener on. The official 1.62
 was uninstalled for the different signature, so this TV's settings were reset once; from here on
