@@ -19,8 +19,8 @@ android {
         // Android 5.0. Compose 1.10 and later need 6.0, so the Compose BOM below stays on 1.9.
         minSdk = 21
         targetSdk = 34
-        versionCode = 171
-        versionName = "2.21-custom-movie"
+        versionCode = 177
+        versionName = "2.23-custom-movie"
         // TMDB's key for the poster wall (PosterWall). Not in the repository: put
         // `tmdb.key=...` in local.properties. A build without it uses the 24 posters in assets.
         val localProps = Properties().apply {
