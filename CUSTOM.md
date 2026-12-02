@@ -6,8 +6,8 @@ Not meant for a pull request: it is our own line of changes, kept on top of `mai
 | | |
 |---|---|
 | Branch | `custom/weather-title` (fork: `caolei-miracle/aerial-tv`) |
-| Baseline | upstream `fd7ff5e` — Aerial 2.21, versionCode 170 (merged 2026-11-29; was 2.16 `695e4a1` / vc159) |
-| Version name | `2.21-custom-movie` (versionCode 171) |
+| Baseline | upstream `9117ec2` — Aerial 2.23, versionCode 176 (merged 2026-12-02; was 2.21 `fd7ff5e` / vc170) |
+| Version name | `2.23-custom-movie` (versionCode 177) |
 | Signing key | `local/aerial-custom.jks`, alias `aerial`, SHA-256 `3459af817ccbfed38b10eff9923662d5a3d9c889ac4f509d19c465a0763e0558` |
 
 ## Where it runs
@@ -23,6 +23,7 @@ Not meant for a pull request: it is our own line of changes, kept on top of `mai
 | MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | 2026-11-21 | `2.15-custom-movie` 158 (installed over 154; upstream 2.15 + all customs, verified on TV) |
 | MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | — | `2.16-custom-movie` 160 (code merged 2026-11-23, NOT built/installed; TV still on 158) |
 | MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | 2026-11-29 | `2.21-custom-movie` 171 (installed over 158; upstream 2.21 + all customs, verified on TV) |
+| MiTV4-ANSM0 (`192.168.1.10`) | 6.0.1 | — | `2.23-custom-movie` 177 (code merged 2026-12-02, NOT built/installed; TV still on 171) |
 
 Home Guard is on (accessibility list), `keep_adb` on, notification listener on. The official 1.62
 was uninstalled for the different signature, so this TV's settings were reset once; from here on
